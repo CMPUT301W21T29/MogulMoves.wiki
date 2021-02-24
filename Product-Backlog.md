@@ -3,18 +3,18 @@ Product backlog for Mogul Moves
 
 | Priority      | US ID         | Story         | Rationale     | Risk level   | Estimated story point |Status
 | ------------- | ------------- | ------------- | ------------- |------------- | ----------------------|--------
-| 1 | US 01.01.01 | Content Cell  | Content Cell  | low |    1       |                      |
-| 1  | US 01.02.01  | Content Cell  | Content Cell  | low |   1        |                    |
-| 1  | US 01.03.01  | Content Cell  | Content Cell  | low |    1       |                    | 
-| 1 | US 01.04.01  | Content Cell  | Content Cell  | low |     1      |
-| 1  | US 01.05.01  | Content Cell  | Content Cell  | medium |    2       |                  |
-| 1 | US 01.08.01  | Content Cell  | Content Cell  |low   |       2  |
-| 1  | US 01.09.01 | Content Cell  | Content Cell  | high |      1    |                      |
-| 1  | US 01.06.01  | Content Cell  | Content Cell  |low  |     1      |                     |
-| 1  | US 01.07.01  | Content Cell  | Content Cell  | low  |     1     |                     |
-| 1  | US 02.01.01  | Content Cell  | Content Cell  | low |      3     |                     |
-| 2 | US 02.02.01  | Content Cell  | Content Cell  | medium |    1       |                   |
-| 2 | US 02.03.01  | Content Cell  | Content Cell  |high  |       2   |                      |
+| 1 | US 01.01.01 | As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.  | Content Cell  | low |    1       |                      |
+| 1  | US 01.02.01  | As an owner, I want to unpublish an experiment.  | Content Cell  | low |   1        |                    |
+| 1  | US 01.03.01  | As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.  | Content Cell  | low |    1       |                    | 
+| 1 | US 01.04.01  | As an owner or experimenter, I want to subscribe to an experiment to participate in it.  | Content Cell  | low |     1      |
+| 1  | US 01.05.01  | As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.  | Content Cell  | medium |    2       |                  |
+| 1 | US 01.08.01  | As an owner, I want to ignore certain experimenters results.  | Content Cell  |low   |       2  |
+| 1  | US 01.09.01 | As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials.  | Content Cell  | high |      1    |                      |
+| 1  | US 01.06.01  | As an owner or experimenter, I want to see histograms of the results of trials.  | Content Cell  |low  |     1      |                     |
+| 1  | US 01.07.01  | As an owner or experimenter, I want to see plots of the results of trials over time.  | Content Cell  | low  |     1     |                     |
+| 1  | US 02.01.01  | As an experimenter, I want to ask a question about an experiment.  | Content Cell  | low |      3     |                     |
+| 2 | US 02.02.01  | As an experimenter or owner, I want to ask to reply to questions about an experiment.  | Content Cell  | medium |    1       |                   |
+| 2 | US 02.03.01  | As an experimenter or owner, I want to browse questions and replies about an experiment.  | Content Cell  |high  |       2   |                      |
 | 2 | US 03.01.01  | Content Cell  | Content Cell  | low |       1   |                       |
 | 2  | US 03.02.01  | Content Cell  | Content Cell  | low   |     1    |                     |
 | 2 | US 03.03.01  | Content Cell  | Content Cell  | low |       1    |                      |

@@ -18,7 +18,7 @@ Product backlog for Mogul Moves
 | 2 | US 03.01.01  | As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result  | Allow experimenter to make QR codes for trial and experiment result  | low |       1   |                       |
 | 2  | US 03.02.01  | As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribe to  | Allow experimenter to access the performance of the trials that are subscribed to by using QR codes  | low   |     1    |                     |
 | 2 | US 03.03.01  | As an experimenter, I want to be able to register an arbitrary bar code to act a specific experiment result for a trial.  | Content Cell  | low |       1    |                      |
-| 2 | US 04.01.01  | As an owner or experimenter, I want a profile with a unique username and my contact information.  | Content Cell  |low  |      1     |                       |
+| 2 | US 04.01.01  | As an owner or experimenter, I want a profile with a unique username and my contact information.  | Allow user to view profile and contact data  |low  |      1     |                       |
 | 3  | US 04.02.01  | As an owner or experimenter, I want to edit the contact information in my profile.  | Content Cell  | low |      4     |                      |
 | 3  | US 04.03.01  | As an owner or experimenter, I want to retrieve and show the profile of a presented user.  | Content Cell  |low  |     2      |                      |
 | 3 | US 05.01.01  | Content Cell  | Content Cell  | low |      1     |                       |

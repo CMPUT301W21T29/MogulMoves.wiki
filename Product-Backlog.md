@@ -15,12 +15,12 @@ Product backlog for Mogul Moves
 | 1  | US 02.01.01  | As an experimenter, I want to ask a question about an experiment.  | Content Cell  | low |      3     |                     |
 | 2 | US 02.02.01  | As an experimenter or owner, I want to ask to reply to questions about an experiment.  | Content Cell  | medium |    1       |                   |
 | 2 | US 02.03.01  | As an experimenter or owner, I want to browse questions and replies about an experiment.  | Content Cell  |high  |       2   |                      |
-| 2 | US 03.01.01  | Content Cell  | Content Cell  | low |       1   |                       |
-| 2  | US 03.02.01  | Content Cell  | Content Cell  | low   |     1    |                     |
-| 2 | US 03.03.01  | Content Cell  | Content Cell  | low |       1    |                      |
-| 2 | US 04.01.01  | Content Cell  | Content Cell  |low  |      1     |                       |
-| 3  | US 04.02.01  | Content Cell  | Content Cell  | low |      4     |                      |
-| 3  | US 04.03.01  | Content Cell  | Content Cell  |low  |     2      |                      |
+| 2 | US 03.01.01  | As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result  | Content Cell  | low |       1   |                       |
+| 2  | US 03.02.01  | As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribe to  | Content Cell  | low   |     1    |                     |
+| 2 | US 03.03.01  | As an experimenter, I want to be able to register an arbitrary bar code to act a specific experiment result for a trial.  | Content Cell  | low |       1    |                      |
+| 2 | US 04.01.01  | As an owner or experimenter, I want a profile with a unique username and my contact information.  | Content Cell  |low  |      1     |                       |
+| 3  | US 04.02.01  | As an owner or experimenter, I want to edit the contact information in my profile.  | Content Cell  | low |      4     |                      |
+| 3  | US 04.03.01  | As an owner or experimenter, I want to retrieve and show the profile of a presented user.  | Content Cell  |low  |     2      |                      |
 | 3 | US 05.01.01  | Content Cell  | Content Cell  | low |      1     |                       |
 | 3  | US 05.02.01  | Content Cell  | Content Cell  |low   |      1    |                      |
 | 3  | US 06.01.01  | Content Cell  | Content Cell  |  medium  |   1      |                   |

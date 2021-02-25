@@ -8,8 +8,8 @@ Product backlog for Mogul Moves
 | 2  | US 01.03.01  | As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.  | Allow user to terminate the experiment and no one can make new changes  | low |    1       |                    | 
 | 1 | US 01.04.01  | As an owner or experimenter, I want to subscribe to an experiment to participate in it.  | Only the subscribed user for the experiment can participate in it  | low |     2      |
 | 1  | US 01.05.01  | As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.  | Allow experimenters to record and upload their results for the trials | medium |    2       |                  |
-| 1 | US 01.08.01  | As an owner, I want to ignore certain experimenters results.  | Content Cell  |low   |       2  |
-| 1  | US 01.09.01 | As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials.  | Content Cell  | high |      1    |                      |
+| 1 | US 01.08.01  | As an owner, I want to ignore certain experimenters results.  | Content Cell  |low   |       1  |
+| 1  | US 01.09.01 | As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials.  | According to the trials' results, generate statistic information for the trials  | medium |      3    |                      |
 | 1  | US 01.06.01  | As an owner or experimenter, I want to see histograms of the results of trials.  | Content Cell  |low  |     1      |                     |
 | 1  | US 01.07.01  | As an owner or experimenter, I want to see plots of the results of trials over time.  | Content Cell  | low  |     1     |                     |
 | 1  | US 02.01.01  | As an experimenter, I want to ask a question about an experiment.  | Content Cell  | low |      3     |                     |

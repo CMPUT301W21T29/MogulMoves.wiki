@@ -1,6 +1,6 @@
 Welcome to the MogulMoves wiki!
 
-[UML](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/UML.png)
+[UML](https://github.com/CMPUT301W21T29/MogulMoves/wiki/UML)
 
 [Backlog](https://github.com/CMPUT301W21T29/MogulMoves/wiki/Product-Backlog)
 
@@ -8,4 +8,4 @@ Welcome to the MogulMoves wiki!
 
 [GUI Mockups](https://github.com/CMPUT301W21T29/MogulMoves/wiki/GUI-Mockups)
 
-[Storyboard](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/storyboard.png)
+[Storyboard](https://github.com/CMPUT301W21T29/MogulMoves/wiki/Storyboard)

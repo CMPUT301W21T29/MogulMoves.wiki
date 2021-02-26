@@ -1,0 +1,8 @@
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/main.png)
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/new%20experiment.png)
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/view%20experiment.png)
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/experiment%20settings.png)
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/user%20profile.png)
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/edit%20profile.png)
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/search.png)
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/qr%20codes/search.png)

@@ -3,3 +3,6 @@
 Jared - started work on MainActivity GUI, going to complete that and link it with other activities/functions this week, as well as add more detail to GUI descriptions
 
 Gengda - created the user profile GUI and trying to link it to the user, trying to add the edit feature to the user profile
+
+
+Mariam - now working on the questions and QRcode aspect. Will be done by the end of the week.

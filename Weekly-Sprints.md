@@ -6,3 +6,5 @@ Gengda - created the user profile GUI and trying to link it to the user, trying 
 
 
 Mariam - now working on the Questions and QRcode aspect. Should be able to complete it by the ending of this week.
+
+Haoyang - was working on geolocation related parts and created some methods, will continue on that, and put them into other classes.

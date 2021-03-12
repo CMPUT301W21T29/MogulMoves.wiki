@@ -9,3 +9,5 @@ Mariam - now working on the Questions aspect. Should be able to complete it by t
 Haoyang - was working on geolocation related parts and created some methods, will continue on that, and put them into other classes.
 
 Decklyn - Set up Android Studio project and made base classes, will continue to add methods and work on Firebase integration 
+
+Josh - started work on the histogram display GUI, going to complete that and hopefully do the same with time plot graphs

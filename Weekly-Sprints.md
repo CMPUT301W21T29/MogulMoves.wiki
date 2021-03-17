@@ -15,3 +15,5 @@ Josh - started work on the histogram display GUI, going to complete that and hop
 # March 16
 
 Jared - finished MainActivity, NewExperiment, ViewExperiment GUI. Linked them with each other and with UserProfile GUI. Finished functionality of adding new experiments and displaying list of experiments in MainActivity. This week will complete as much functionality of ViewExperimentActivity as possible, as well as integrating question code into it. This includes being able to subscribe and add trials. 
+
+Josh - continued work on the histogram display GUI and started creating the timeplot display GUI, this week i'll finish the histogram and timeplot GUIs

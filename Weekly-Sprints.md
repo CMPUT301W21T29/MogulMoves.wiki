@@ -19,3 +19,5 @@ Jared - finished MainActivity, NewExperiment, ViewExperiment GUI. Linked them wi
 Josh - continued work on the histogram display GUI and started creating the timeplot display GUI, this week i'll finish the histogram and timeplot GUIs
 
 Gengda - finished edit user profile GUI, created the functionality of editing user profile, trying to link the user profile to the whole activity
+
+Decklyn - Refactored and added to most of the base classes, added DatabaseHandler and all the Serializer classes. Made javadocs for most of the classes, created ObjectContext and refactored program around it. Will update UML and do bug fixes relating to backend issues.

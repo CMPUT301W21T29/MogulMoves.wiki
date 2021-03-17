@@ -11,3 +11,7 @@ Haoyang - was working on geolocation related parts and created some methods, wil
 Decklyn - Set up Android Studio project and made base classes, will continue to add methods and work on Firebase integration 
 
 Josh - started work on the histogram display GUI, going to complete that and hopefully do the same with time plot graphs
+
+# March 16
+
+Jared - finished MainActivity, NewExperiment, ViewExperiment GUI. Linked them with each other and with UserProfile GUI. Finished functionality of adding new experiments and displaying list of experiments in MainActivity. This week will complete as much functionality of ViewExperimentActivity as possible, as well as integrating question code into it. This includes being able to subscribe and add trials. 

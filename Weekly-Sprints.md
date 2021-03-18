@@ -23,3 +23,5 @@ Gengda - finished edit user profile GUI, created the functionality of editing us
 Decklyn - Refactored and added to most of the base classes, added DatabaseHandler and all the Serializer classes. Made javadocs for most of the classes, created ObjectContext and refactored program around it. Will update UML and do bug fixes relating to backend issues.
 
 Mariam - Making corrections to the GUI for asking questions, also working on the GUI for how to reply the questions.
+
+Haoyang - finish refactoring and linking all location required and related classes, also working on geo warning activity and its GUI. Will start working on getting GPS and map.

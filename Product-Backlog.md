@@ -21,7 +21,7 @@ Product backlog for Mogul Moves
 | 2 | US 04.01.01  | As an owner or experimenter, I want a profile with a unique username and my contact information.  | Allow user to view profile and contact data  |low  |      1     |in progress|
 | 3  | US 04.02.01  | As an owner or experimenter, I want to edit the contact information in my profile.  | Allow user to change profile info  | low |      2     |in progress|
 | 3  | US 04.03.01  | As an owner or experimenter, I want to retrieve and show the profile of a presented user.  | Allow user to present profile to presented user  |low  |     2      |not started|
-| 3 | US 05.01.01  | As an experimenter, I want to specify a keyword, and search for all experiments that are available.   | Allow user to search for experiments  | low |      3     |not started|
+| 3 | US 05.01.01  | As an experimenter, I want to specify a keyword, and search for all experiments that are available.   | Allow user to search for experiments  | low |      3     |in progress|
 | 3  | US 05.02.01  | As an experimenter, I want search results to show each experiment with its description, owner username, and status.  | Allow user to see search results of any experiment  |low   |      1    |not started|
 | 3  | US 06.01.01  | As an owner, I want to specify a Geo-location is required or not for trials.  | This can let the experimenter know if he needs to specify his geo-location before he decides to submit trials  |  medium  |   1      |finished|
 | 3  | US 06.02.01  | As an experimenter, I want to add Geo-location to experimental trials that need it.  | Allow experimenter to add his geo-locations to his trial |low  |          3 |mostly done|

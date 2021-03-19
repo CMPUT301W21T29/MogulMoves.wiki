@@ -24,4 +24,4 @@ Decklyn - Refactored and added to most of the base classes, added DatabaseHandle
 
 Mariam - Making corrections to the GUI for asking questions, also working on the GUI for how to reply the questions.
 
-Haoyang - finish refactoring and linking all location required and related classes, also working on geo warning activity and its GUI. Will start working on getting GPS and map.
+Haoyang - finish refactoring and linking all location required and related classes. Also working on geo info and warning activity and its GUI in my branch. Will start working on getting GPS and map.

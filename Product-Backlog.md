@@ -10,7 +10,7 @@ Product backlog for Mogul Moves
 | 1  | US 01.05.01  | As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.  | Allow experimenters to record and upload their results for the trials | medium |    3       |mostly done except for the offline component|
 | 1 | US 01.08.01  | As an owner, I want to ignore certain experimenters results.  | Owner has the ability to make experimenters' results invisible  |medium |       2  |not started|
 | 1  | US 01.09.01 | As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials.  | According to the trials' results, generate statistic information for the trials  | medium |      2    |finished|
-| 1  | US 01.06.01  | As an owner or experimenter, I want to see histograms of the results of trials.  | User is able to get the histograms from the results of trials  |low  |     4      |in progress|
+| 1  | US 01.06.01  | As an owner or experimenter, I want to see histograms of the results of trials.  | User is able to get the histograms from the results of trials  |low  |     4      |finished|
 | 1  | US 01.07.01  | As an owner or experimenter, I want to see plots of the results of trials over time.  | User is able to get the plots of results with respect to time  | low  |     4     |in progress|
 | 1  | US 02.01.01  | As an experimenter, I want to ask a question about an experiment.  | Allow experimenter to post a question about an experiment that everyone can see | low |      3     |finished|
 | 1 | US 02.02.01  | As an experimenter or owner, I want to ask to reply to questions about an experiment.  | Allow user to reply to the posted questions for an experiment  | low |    2       |finished|

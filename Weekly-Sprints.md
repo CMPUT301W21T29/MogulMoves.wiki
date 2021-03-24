@@ -31,3 +31,5 @@ Haoyang - finish refactoring and linking all location required and related class
 Jared - Added ability to view statistics, functionality for adding trials and subscribing, as well as integrating other code. This week will start work on the search function and maybe touch up the questions UI.
 
 Haoyang - Keep working on following 06.0x.
+
+Mariam - Start working on 03.01.01, generating QR code.

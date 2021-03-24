@@ -26,6 +26,6 @@ Mariam - Making corrections to the GUI for asking questions, also working on the
 
 Haoyang - finish refactoring and linking all location required and related classes in main branch. Also working on geo info and warning activity and its GUI in my branch. Will start working on getting GPS and map.
 
-#March 23
+# March 23
 
 Jared - Added ability to view statistics, functionality for adding trials and subscribing, as well as integrating other code. This week will start work on the search function and maybe touch up the questions UI.

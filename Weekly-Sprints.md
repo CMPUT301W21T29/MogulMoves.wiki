@@ -35,3 +35,5 @@ Haoyang - Keep working on following 06.0x.
 Mariam - Start working on 03.01.01, generating QR code.
 
 Josh - last week i finished 1.06.01 (histogram) and 1.07.01 (time plot), this week i'll start working on 1.03.01 (ending an experiment)
+
+Gengda - Start looking at US 06.04.01 and will start working on it.

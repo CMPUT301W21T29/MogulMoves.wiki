@@ -32,7 +32,7 @@ Jared - Added ability to view statistics, functionality for adding trials and su
 
 Haoyang - Keep working on following 06.0x, for this week start looking into map integration in 06.04, will work closely with Gengda
 
-Mariam - Start working on 03.01.01, generating QR code.
+Mariam - Start working on 01.03.01, ending experiment.
 
 Josh - last week i finished 1.06.01 (histogram) and 1.07.01 (time plot), this week i'll start working on 1.03.01 (ending an experiment)
 

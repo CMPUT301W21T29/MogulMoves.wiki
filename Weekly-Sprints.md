@@ -39,3 +39,7 @@ Josh - last week i finished 1.06.01 (histogram) and 1.07.01 (time plot), this we
 Gengda - Start looking at US 06.0x.01 and will start working on it.
 
 Decklyn - Updated UML and did a lot of bug fixing.
+
+# March 31
+
+Jared - added ExperimentSearch activity, will finish functionality of that along with being able to view other user profiles.

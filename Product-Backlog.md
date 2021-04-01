@@ -5,7 +5,7 @@ Product backlog for Mogul Moves
 | ------------- | ------------- | ------------- | ------------- |------------- | ----------------------|--------
 | 1 | US 01.01.01 | As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.  | Allow owner to add the experiment with some basic parameters  | low |    3       |finished|
 | 1  | US 01.02.01  | As an owner, I want to unpublish an experiment.  | Allow owner to unpublish/delete the experiment  | low |   1        |not started|
-| 2  | US 01.03.01  | As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.  | Allow owner to terminate the experiment and no one can make new changes  | low |    1       |not started| 
+| 2  | US 01.03.01  | As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.  | Allow owner to terminate the experiment and no one can make new changes  | low |    1       |in progress| 
 | 1 | US 01.04.01  | As an owner or experimenter, I want to subscribe to an experiment to participate in it.  | Participating in an experiment automatically subscribes a user to it  | low |     2      |finished|
 | 1  | US 01.05.01  | As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.  | Allow experimenters to record and upload their results for the trials | medium |    3       |finished|
 | 1 | US 01.08.01  | As an owner, I want to ignore certain experimenters results.  | Owner has the ability to make experimenters' results invisible  |medium |       2  |not started|

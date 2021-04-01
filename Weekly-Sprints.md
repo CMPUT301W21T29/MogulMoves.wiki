@@ -43,3 +43,4 @@ Decklyn - Updated UML and did a lot of bug fixing.
 # March 31
 
 Jared - added ExperimentSearch activity, will finish functionality of that along with being able to view other user profiles.
+Decklyn - will work on bar code/qr code backend among other backend fixes

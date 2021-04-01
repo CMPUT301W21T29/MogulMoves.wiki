@@ -46,3 +46,5 @@ Jared - added ExperimentSearch activity, will finish functionality of that along
 Decklyn - will work on bar code/qr code backend among other backend fixes
 
 Mariam - Will be finishing the ending experiment part
+
+Gengda - Worked on the map, location stuff and will keep working on it

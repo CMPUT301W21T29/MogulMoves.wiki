@@ -50,4 +50,4 @@ Mariam - Will be finishing the ending experiment part
 
 Gengda - Worked on the map, location stuff and will keep working on it
 
-Haoyang - Keep working on the remaining 06.0x, warning and map display activity
+Haoyang - Keep working on the remaining 06.0x, finish 06.04 (view the collection of location inputs from all trials), try to finish 06.02 and 06.03

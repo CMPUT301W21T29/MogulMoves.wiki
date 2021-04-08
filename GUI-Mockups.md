@@ -12,5 +12,5 @@ Activity to display profile information for a user.
 Activity to edit profile information for a user.  
 ![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/search.png)  
 Activity to search database for matching experiments.  
-![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/qr%20codes.png)  
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/qr.png)  
 Activity that lists generated QR codes for subscribed experiments of any type except for measurement. Clicking on each brings up a fragment with the code. The buttons on the bottom allow you to generate these codes, as well as assign bar codes to each.  

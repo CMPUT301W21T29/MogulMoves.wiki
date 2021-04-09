@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/storyboard.png)
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gamerboard.png)

@@ -1,4 +1,4 @@
-![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/main.png)  
+![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/main_activity.png)  
 Main activity - displays a list of subscribed experiments, along with having image buttons on the toolbar to link to other activities.  
 ![](https://github.com/CMPUT301W21T29/MogulMoves/blob/main/doc/gui%20mockups/new%20experiment.png)  
 Activity to add info for a new experiment and publish it.  
